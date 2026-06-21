@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+.env
+
+# Chroma vektör DB (yerel veri)
+backend/chroma_db/
+
+# Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# Editör / OS
+.vscode/
+.DS_Store
